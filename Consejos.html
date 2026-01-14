@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consejos de Prevención - Básica Superior</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="logo.png" type="image/png">
+    <link rel="stylesheet" href="Estilo4.css">
+</head>
+<body>
+    <!-- TRANSICIÓN ENTRE PÁGINAS -->
+    <div id="pageTransition" class="active">
+        <span class="loader"></span>
+    </div>
+    
+    <!-- MODAL PARA REPRODUCIR VIDEOS -->
+    <div id="videoModal" class="video-modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="video-container">
+                <iframe id="modalVideo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <div class="video-info">
+                <h3 id="modalTitle"></h3>
+                <p id="modalDescription"></p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- HEADER Y MENÚ -->
+    <header>
+        <div class="container">
+            <nav class="nav-container">
+                <a href="#" class="logo">
+                    <i class="fas fa-shield-alt"></i>
+                    <span class="logo-text">Consejos Digitales</span>
+                </a>
+                
+                <button class="mobile-toggle" id="mobileToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="Normas.html" class="nav-link">Normas</a></li>
+                    <li><a href="#" class="nav-link active">Consejos</a></li>
+                    <li><a href="Recursos.html" class="nav-link">Recursos</a></li>
+                    <li><a href="Evaluacion.html" class="nav-link">Evaluación</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- BANNER SUPERIOR - VACÍO PARA TU BANNER -->
+    <section class="banner">
+        <div class="banner-placeholder">
+            <i class="fas fa-image"></i>
+            <img src="Banner.gif" alt="Tu Banner Aquí">
+        </div>
+    </section>
+    
+    <!-- CARRUSEL DE IMÁGENES - CON IMÁGENES MEJORADAS -->
+    <section class="carousel-section">
+        <div class="container">
+            <div class="carousel-container">
+                <!-- Slide 1 - Imagen local -->
+                <div class="carousel-slide active">
+                    <img src="proteger.png" alt="Seguridad Digital" style="object-position: center 70%;">
+                    <div class="carousel-caption">
+                        <h3>Protege tu Información Personal</h3>
+                        <p>Aprende a configurar la privacidad de tus cuentas</p>
+                    </div>
+                </div>
+                
+                <!-- Slide 2 - Imagen local -->
+                <div class="carousel-slide">
+                    <img src="Segura.png" alt="Contraseñas Seguras" style="object-position: center 60%;">
+                    <div class="carousel-caption">
+                        <h3>Contraseñas Fuertes y Únicas</h3>
+                        <p>La primera línea de defensa en tu seguridad digital</p>
+                    </div>
+                </div>
+                
+                <!-- Slide 3 - Imagen local -->
+                <div class="carousel-slide">
+                    <img src="interracion.png" alt="Interacción Segura" style="object-position: center 65%;">
+                    <div class="carousel-caption">
+                        <h3>Interacción Responsable en Línea</h3>
+                        <p>Conéctate de forma segura con otros usuarios</p>
+                    </div>
+                </div>
+                
+                <!-- Slide 4 - Imagen local -->
+                <div class="carousel-slide">
+                    <img src="gestion.png" alt="Tiempo de Uso" style="object-position: center 75%;">
+                    <div class="carousel-caption">
+                        <h3>Gestión Saludable del Tiempo</h3>
+                        <p>Equilibra tu vida digital y offline</p>
+                    </div>
+                </div>
+                
+                <!-- Controles del carrusel -->
+                <div class="carousel-nav">
+                    <button class="carousel-btn prev-btn">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="carousel-btn next-btn">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+                
+                <!-- Puntos de navegación -->
+                <div class="carousel-dots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                    <span class="dot" data-slide="3"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- TARJETAS DE CONSEJOS - INFORMACIÓN MODIFICADA Y DIFERENTE -->
+    <section class="consejos-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Consejos Esenciales de Seguridad</h2>
+                <p>Implementa estas recomendaciones para una experiencia digital más segura</p>
+            </div>
+            
+            <div class="consejos-grid">
+                <!-- Consejo 1 - Información diferente -->
+                <div class="consejo-card">
+                    <img src="reflexion.jpeg" alt="Piensa Antes de Publicar" class="consejo-img">
+                    <div class="consejo-content">
+                        <span class="consejo-category">Publicación</span>
+                        <h3>Reflexiona Antes de Compartir</h3>
+                        <p>Pregúntate: ¿Esta publicación podría afectarme en el futuro? ¿Estoy compartiendo demasiada información personal? Una vez publicado, pierdes el control.</p>
+                        <div class="consejo-stats"></div>
+                    </div>
+                </div>
+                
+                <!-- Consejo 2 - Información diferente -->
+                <div class="consejo-card">
+                    <img src="Autenticacion.png" alt="Contraseñas Únicas" class="consejo-img">
+                    <div class="consejo-content">
+                        <span class="consejo-category">Autenticación</span>
+                        <h3>Autenticación en Dos Pasos</h3>
+                        <p>Activa la verificación en dos pasos en todas tus cuentas importantes. Agrega una capa extra de seguridad más allá de la contraseña.</p>
+                        <div class="consejo-stats"></div>
+                    </div>
+                </div>
+                
+                <!-- Consejo 3 - Información diferente -->
+                <div class="consejo-card">
+                    <img src="analisis.png" alt="Verificación" class="consejo-img">
+                    <div class="consejo-content">
+                        <span class="consejo-category">Contactos</span>
+                        <h3>Analiza Perfiles Sospechosos</h3>
+                        <p>Desconfía de perfiles con pocas fotos, amigos o publicaciones. Verifica identidades antes de aceptar solicitudes de amistad.</p>
+                        <div class="consejo-stats"></div>
+                    </div>
+                </div>
+                
+                <!-- Consejo 4 - Información diferente -->
+                <div class="consejo-card">
+                    <img src="descanso.png" alt="Tiempo" class="consejo-img">
+                    <div class="consejo-content">
+                        <span class="consejo-category">Bienestar Digital</span>
+                        <h3>Descansos Digitales Programados</h3>
+                        <p>Establece horarios específicos para desconectarte. Usa aplicaciones de control parental para limitar el tiempo en redes sociales.</p>
+                        <div class="consejo-stats"></div>
+                    </div>
+                </div>
+                
+                <!-- Consejo 5 - Información diferente -->
+                <div class="consejo-card">
+                    <img src="herramienta.png" alt="Reportar" class="consejo-img">
+                    <div class="consejo-content">
+                        <span class="consejo-category">Protección</span>
+                        <h3>Conoce las Herramientas de Reporte</h3>
+                        <p>Aprende a usar las funciones de reporte de cada plataforma. Reporta contenido inapropiado, acoso o perfiles falsos inmediatamente.</p>
+                        <div class="consejo-stats"></div>
+                    </div>
+                </div>
+                
+                <!-- Consejo 6 - Información diferente -->
+                <div class="consejo-card">
+                    <img src="Actualizado.png" alt="Seguridad" class="consejo-img">
+                    <div class="consejo-content">
+                        <span class="consejo-category">Actualizaciones</span>
+                        <h3>Mantén Todo Actualizado</h3>
+                        <p>Actualiza regularmente tus aplicaciones, sistema operativo y navegador. Las actualizaciones frecuentemente incluyen parches de seguridad importantes.</p>
+                        <div class="consejo-stats"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- SECCIÓN DE VIDEOS - CON MODAL FUNCIONAL -->
+    <section class="videos-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Recursos Audiovisuales</h2>
+                <p>Aprende de forma visual con estos videos educativos</p>
+            </div>
+            
+            <div class="videos-container">
+                <!-- Video 1 - CON IMAGEN Y MODAL -->
+                <div class="video-card">
+                    <div class="video-header">
+                        <!-- Mostrar imagen en lugar de iframe -->
+                        <img src="https://img.youtube.com/vi/ij5axMjXl2I/hqdefault.jpg" 
+                             alt="Guía de Privacidad en Redes" 
+                             class="video-thumbnail">
+                        
+                        <!-- Overlay para reproducir - ahora abre el modal -->
+                        <div class="video-play-overlay" onclick="openVideoModal('ij5axMjXl2I')">
+                            <div class="video-play">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="video-content">
+                        <h3>Guía Completa de Privacidad en Redes</h3>
+                        <p>Aprende paso a paso cómo configurar la privacidad en Facebook, Instagram, TikTok y otras plataformas populares para estudiantes.</p>
+                        <div class="video-meta">
+
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Video 2 - CON IMAGEN Y MODAL -->
+                <div class="video-card">
+                    <div class="video-header">
+                        <!-- Mostrar imagen en lugar de iframe -->
+                        <img src="https://img.youtube.com/vi/L6jt8xeD1AA/hqdefault.jpg" 
+                             alt="Contraseñas Seguras" 
+                             class="video-thumbnail">
+                        
+                        <!-- Overlay para reproducir - ahora abre el modal -->
+                        <div class="video-play-overlay" onclick="openVideoModal('L6jt8xeD1AA')">
+                            <div class="video-play">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="video-content">
+                        <h3>Cómo Crear Contraseñas Seguras</h3>
+                        <p>Técnicas efectivas para crear contraseñas fuertes que sean fáciles de recordar pero difíciles de descifrar. Ideal para estudiantes.</p>
+                        <div class="video-meta">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- SECCIÓN DE ESTADÍSTICAS -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Datos Importantes</h2>
+                <p>Estadísticas que debes conocer sobre seguridad digital</p>
+            </div>
+            
+            <div class="stats-container">
+                <div class="stat-card">
+                    <div class="stat-number">73%</div>
+                    <div class="stat-text">de estudiantes han experimentado algún riesgo en línea</div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-number">42%</div>
+                    <div class="stat-text">de jóvenes comparten información personal con desconocidos</div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-number">68%</div>
+                    <div class="stat-text">usa la misma contraseña para múltiples cuentas</div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-number">89%</div>
+                    <div class="stat-text">se beneficia de aprender normas de prevención digital</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- SECCIÓN DE TESTIMONIOS -->
+    <section class="testimonios-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Experiencias de Estudiantes</h2>
+                <p>Lo que otros estudiantes opinan sobre la seguridad digital</p>
+            </div>
+            
+            <div class="testimonios-container">
+                <div class="testimonio-card">
+                    <div class="testimonio-header">
+                        <div class="testimonio-avatar">M</div>
+                        <div class="testimonio-info">
+                            <h4>María González</h4>
+                            <p>Estudiante, 14 años</p>
+                        </div>
+                    </div>
+                    <div class="testimonio-text">
+                        "Después de seguir estos consejos, me siento mucho más segura al usar redes sociales. Aprendí a configurar mi privacidad correctamente."
+                    </div>
+                </div>
+                
+                <div class="testimonio-card">
+                    <div class="testimonio-header">
+                        <div class="testimonio-avatar">C</div>
+                        <div class="testimonio-info">
+                            <h4>Carlos Rodríguez</h4>
+                            <p>Estudiante, 15 años</p>
+                        </div>
+                    </div>
+                    <div class="testimonio-text">
+                        "Los videos educativos me ayudaron a entender cómo crear contraseñas seguras. Ahora uso un gestor de contraseñas para todas mis cuentas."
+                    </div>
+                </div>
+                
+                <div class="testimonio-card">
+                    <div class="testimonio-header">
+                        <div class="testimonio-avatar">A</div>
+                        <div class="testimonio-info">
+                            <h4>Ana Martínez</h4>
+                            <p>Estudiante, 13 años</p>
+                        </div>
+                    </div>
+                    <div class="testimonio-text">
+                        "Antes aceptaba solicitudes de cualquiera. Ahora verifico cada perfil y solo acepto a personas que conozco personalmente."
+                    </div>
+                </div>
+                
+                <div class="testimonio-card">
+                    <div class="testimonio-header">
+                        <div class="testimonio-avatar">J</div>
+                        <div class="testimonio-info">
+                            <h4>José Pérez</h4>
+                            <p>Estudiante, 14 años</p>
+                        </div>
+                    </div>
+                    <div class="testimonio-text">
+                        "Establecer límites de tiempo me ha ayudado a balancear mejor mis estudios y el uso de redes sociales. Me siento más productivo."
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Consejos Digitales</h3>
+                    <p>Iniciativa educativa para promover el uso seguro y responsable de redes sociales entre estudiantes de Básica Superior.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="Normas.html">Normas</a></li>
+                        <li><a href="#">Consejos</a></li>
+                        <li><a href="Recursos.html">Recursos</a></li>
+                        <li><a href="Evaluacion.html">Evaluación</a></li>
+                    </ul>
+                </div>
+                
+ 
+            
+            <div class="copyright">
+                <p>&copy; 2026 Consejos Digitales - Prevención en Redes Sociales para Básica Superior</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Menú móvil
+        document.getElementById('mobileToggle').addEventListener('click', function() {
+            document.getElementById('navMenu').classList.toggle('active');
+            this.querySelector('i').classList.toggle('fa-bars');
+            this.querySelector('i').classList.toggle('fa-times');
+        });
+        
+        // Cerrar menú al hacer clic en un enlace
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', function() {
+                document.getElementById('navMenu').classList.remove('active');
+                document.getElementById('mobileToggle').querySelector('i').classList.add('fa-bars');
+                document.getElementById('mobileToggle').querySelector('i').classList.remove('fa-times');
+            });
+        });
+        
+        // Carrusel de imágenes
+        const slides = document.querySelectorAll('.carousel-slide');
+        const dots = document.querySelectorAll('.dot');
+        const prevBtn = document.querySelector('.prev-btn');
+        const nextBtn = document.querySelector('.next-btn');
+        let currentSlide = 0;
+        
+        function showSlide(n) {
+            // Ocultar todas las slides
+            slides.forEach(slide => slide.classList.remove('active'));
+            dots.forEach(dot => dot.classList.remove('active'));
+            
+            // Ajustar índice si es necesario
+            if (n >= slides.length) currentSlide = 0;
+            if (n < 0) currentSlide = slides.length - 1;
+            
+            // Mostrar slide actual
+            slides[currentSlide].classList.add('active');
+            dots[currentSlide].classList.add('active');
+        }
+        
+        function nextSlide() {
+            currentSlide++;
+            showSlide(currentSlide);
+        }
+        
+        function prevSlide() {
+            currentSlide--;
+            showSlide(currentSlide);
+        }
+        
+        // Event listeners para botones
+        nextBtn.addEventListener('click', nextSlide);
+        prevBtn.addEventListener('click', prevSlide);
+        
+        // Event listeners para dots
+        dots.forEach((dot, index) => {
+            dot.addEventListener('click', () => {
+                currentSlide = index;
+                showSlide(currentSlide);
+            });
+        });
+        
+        // Autoavance del carrusel
+        let slideInterval = setInterval(nextSlide, 5000);
+        
+        // Pausar autoavance al interactuar
+        const carouselContainer = document.querySelector('.carousel-container');
+        carouselContainer.addEventListener('mouseenter', () => {
+            clearInterval(slideInterval);
+        });
+        
+        carouselContainer.addEventListener('mouseleave', () => {
+            slideInterval = setInterval(nextSlide, 5000);
+        });
+        
+        // Animación al hacer scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    if (entry.target.classList.contains('consejo-card')) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                }
+            });
+        }, observerOptions);
+        
+        // Observar tarjetas de consejos
+        document.querySelectorAll('.consejo-card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(card);
+        });
+        
+        // MODAL DE VIDEO
+        const videoModal = document.getElementById('videoModal');
+        const modalVideo = document.getElementById('modalVideo');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalDescription = document.getElementById('modalDescription');
+        const modalClose = document.querySelector('.modal-close');
+        const modalOverlay = document.querySelector('.modal-overlay');
+        
+        // Datos de los videos
+        const videos = {
+            'ij5axMjXl2I': {
+                title: 'Guía Completa de Privacidad en Redes',
+                description: 'Aprende paso a paso cómo configurar la privacidad en Facebook, Instagram, TikTok y otras plataformas populares para estudiantes.',
+                duration: '15:30 min',
+                category: 'Seguridad Digital'
+            },
+            '8ZtInClXe1Q': {
+                title: 'Cómo Crear Contraseñas Seguras',
+                description: 'Técnicas efectivas para crear contraseñas fuertes que sean fáciles de recordar pero difíciles de descifrar. Ideal para estudiantes.',
+                duration: '12:45 min',
+                category: 'Seguridad'
+            }
+        };
+        
+        // Función para abrir el modal con un video
+        function openVideoModal(videoId) {
+            // Configurar el iframe con la URL correcta
+            modalVideo.src = `https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0&modestbranding=1&controls=1`;
+            
+            // Configurar la información del video
+            if (videos[videoId]) {
+                const video = videos[videoId];
+                modalTitle.textContent = video.title;
+                modalDescription.textContent = `${video.description}`;
+            }
+            
+            // Mostrar el modal
+            videoModal.classList.add('active');
+            document.body.style.overflow = 'hidden'; // Prevenir scroll en el fondo
+        }
+        
+        // Función para cerrar el modal
+        function closeVideoModal() {
+            videoModal.classList.remove('active');
+            modalVideo.src = ''; // Detener el video
+            document.body.style.overflow = ''; // Restaurar scroll
+        }
+        
+        // Event listeners para el modal
+        modalClose.addEventListener('click', closeVideoModal);
+        modalOverlay.addEventListener('click', closeVideoModal);
+        
+        // Cerrar modal con la tecla ESC
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && videoModal.classList.contains('active')) {
+                closeVideoModal();
+            }
+        });
+        
+        // TRANSICIÓN ENTRE PÁGINAS
+        document.addEventListener("DOMContentLoaded", function() {
+            const transition = document.getElementById("pageTransition");
+            
+            // 1. Remover transición inicial
+            window.addEventListener("load", function() {
+                setTimeout(function() {
+                    transition.classList.remove("active");
+                }, 800);
+            });
+            
+            // 2. Lista de páginas a las que aplicamos transición
+            const externalPages = [
+                "index.html", 
+                "Normas.html", 
+                "Consejos.html", 
+                "Recursos.html", 
+                "Contacto.html", 
+                "Linea de tiempo.html"
+            ];
+            
+            // 3. Función para verificar si estamos en la página actual
+            function isCurrentPage(url) {
+                const currentPath = window.location.pathname;
+                const currentPage = currentPath.split('/').pop();
+                
+                if (currentPage === "") return url === "index.html";
+                return currentPage === url;
+            }
+            
+            // 4. Aplicar transición a TODOS los enlaces
+            document.querySelectorAll("a").forEach(link => {
+                link.addEventListener("click", function(e) {
+                    const href = this.getAttribute("href");
+                    
+                    // Si no hay href o es un ancla (#), ignorar
+                    if (!href || href.startsWith("#")) {
+                        return;
+                    }
+                    
+                    // Verificar si es una página externa (de nuestra lista)
+                    let isExternal = false;
+                    for (const page of externalPages) {
+                        if (href.includes(page)) {
+                            isExternal = true;
+                            break;
+                        }
+                    }
+                    
+                    // Si es una página externa y NO es la página actual
+                    if (isExternal && !isCurrentPage(href)) {
+                        e.preventDefault(); // Detener navegación inmediata
+                        
+                        // Activar transición
+                        transition.classList.add("active");
+                        
+                        // Navegar después de 800ms (tiempo de animación)
+                        setTimeout(() => {
+                            window.location.href = href;
+                        }, 800);
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

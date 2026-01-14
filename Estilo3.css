@@ -1,0 +1,817 @@
+        :root {
+            --verde-menta: #88C9B1;
+            --verde-oscuro: #2E5C4D;
+            --gris-claro: #F5F8F7;
+            --gris-medio: #E1E8E5;
+            --gris-oscuro: #5A6D66;
+            --blanco: #FFFFFF;
+            --texto-oscuro: #2C3E40;
+            --acento-claro: #A8D9C9;
+            --acento-naranja: #E07A5F;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: var(--gris-claro);
+            color: var(--texto-oscuro);
+            line-height: 1.6;
+        }
+        
+        /* Header y Navegación */
+        header {
+            background-color: var(--verde-oscuro);
+            box-shadow: 0 2px 15px rgba(46, 92, 77, 0.2);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.2rem 0;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            color: var(--blanco);
+            text-decoration: none;
+            transition: transform 0.3s ease;
+        }
+        
+        .logo:hover {
+            transform: scale(1.05);
+        }
+        
+        .logo i {
+            font-size: 1.8rem;
+            margin-right: 0.8rem;
+            color: var(--verde-menta);
+        }
+        
+        .logo-text {
+            font-size: 1.5rem;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+        }
+        
+        /* Botón de Regreso */
+        .btn-regresar {
+            display: flex;
+            align-items: center;
+            background-color: var(--acento-naranja);
+            color: var(--blanco);
+            padding: 0.8rem 1.8rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(224, 122, 95, 0.3);
+        }
+        
+        .btn-regresar:hover {
+            background-color: var(--blanco);
+            color: var(--acento-naranja);
+            transform: translateX(-5px);
+            box-shadow: 0 6px 15px rgba(224, 122, 95, 0.4);
+        }
+        
+        .btn-regresar i {
+            margin-right: 0.8rem;
+            transition: transform 0.3s ease;
+        }
+        
+        .btn-regresar:hover i {
+            transform: translateX(-3px);
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--verde-oscuro) 0%, #1e4738 100%);
+            color: var(--blanco);
+            padding: 5rem 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0,0 L100,0 L100,100 Z" fill="rgba(255,255,255,0.05)"/></svg>');
+            background-size: cover;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2.5rem;
+            opacity: 0.95;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        /* Línea de Tiempo */
+        .timeline-section {
+            padding: 6rem 0;
+            background-color: var(--gris-claro);
+            position: relative;
+        }
+        
+        .timeline-title {
+            text-align: center;
+            margin-bottom: 5rem;
+            color: var(--verde-oscuro);
+        }
+        
+        .timeline-title h2 {
+            font-size: 2.8rem;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 1rem;
+            margin-bottom: 1rem;
+        }
+        
+        .timeline-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 150px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--verde-menta), var(--acento-naranja));
+            border-radius: 2px;
+        }
+        
+        .timeline-title p {
+            font-size: 1.2rem;
+            color: var(--gris-oscuro);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .timeline {
+            position: relative;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px 0;
+        }
+        
+        /* Línea central */
+        .timeline::before {
+            content: '';
+            position: absolute;
+            width: 6px;
+            background: linear-gradient(to bottom, var(--verde-menta), var(--verde-oscuro));
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(136, 201, 177, 0.3);
+        }
+        
+        /* Contenedores de la línea de tiempo - ARREGLADO */
+        .timeline-container {
+            padding: 20px 40px;
+            position: relative;
+            width: 50%;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+            box-sizing: border-box;
+        }
+        
+        .timeline-container.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Contenedores izquierdos */
+        .timeline-container.left {
+            left: 0;
+            padding-right: 70px;
+        }
+        
+        /* Contenedores derechos */
+        .timeline-container.right {
+            left: 50%;
+            padding-left: 70px;
+        }
+        
+        /* Contenido de la línea de tiempo */
+        .timeline-content {
+            padding: 30px;
+            background-color: var(--blanco);
+            position: relative;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(46, 92, 77, 0.1);
+            transition: all 0.4s ease;
+            border-top: 5px solid var(--verde-menta);
+            overflow: hidden;
+        }
+        
+        .timeline-content::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, var(--verde-menta), var(--acento-claro));
+        }
+        
+        .timeline-content:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 15px 35px rgba(46, 92, 77, 0.15);
+        }
+        
+        /* Círculos en la línea central */
+        .timeline-container::after {
+            content: '';
+            position: absolute;
+            width: 24px;
+            height: 24px;
+            background-color: var(--blanco);
+            border: 5px solid var(--verde-menta);
+            border-radius: 50%;
+            top: 50px;
+            z-index: 1;
+            box-shadow: 0 0 15px rgba(136, 201, 177, 0.5);
+        }
+        
+        .timeline-container.left::after {
+            right: -12px;
+        }
+        
+        .timeline-container.right::after {
+            left: -12px;
+        }
+        
+        /* Flechas */
+        .timeline-container.left .timeline-content::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 0;
+            border-style: solid;
+            border-width: 15px 0 15px 15px;
+            border-color: transparent transparent transparent var(--blanco);
+            top: 50px;
+            right: -15px;
+            transform: translateY(-50%);
+        }
+        
+        .timeline-container.right .timeline-content::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 0;
+            border-style: solid;
+            border-width: 15px 15px 15px 0;
+            border-color: transparent var(--blanco) transparent transparent;
+            top: 50px;
+            left: -15px;
+            transform: translateY(-50%);
+        }
+        
+        /* Contenido específico */
+        .timeline-year {
+            font-weight: bold;
+            color: var(--acento-naranja);
+            font-size: 1.6rem;
+            margin-bottom: 0.8rem;
+            display: flex;
+            align-items: center;
+        }
+        
+        .timeline-year::before {
+            content: '📅';
+            margin-right: 10px;
+            font-size: 1.4rem;
+        }
+        
+        .timeline-event {
+            font-weight: 700;
+            color: var(--verde-oscuro);
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            line-height: 1.4;
+        }
+        
+        .timeline-description {
+            margin-bottom: 1.5rem;
+            line-height: 1.7;
+            color: var(--gris-oscuro);
+        }
+        
+        .timeline-impact {
+            display: flex;
+            align-items: flex-start;
+            margin-top: 1.5rem;
+            padding: 15px;
+            background-color: rgba(168, 217, 201, 0.15);
+            border-radius: 10px;
+            border-left: 4px solid var(--acento-naranja);
+            transition: all 0.3s ease;
+        }
+        
+        .timeline-impact:hover {
+            background-color: rgba(168, 217, 201, 0.25);
+            transform: translateX(5px);
+        }
+        
+        .timeline-impact i {
+            margin-right: 15px;
+            color: var(--acento-naranja);
+            font-size: 1.4rem;
+            margin-top: 3px;
+        }
+        
+        .timeline-impact span {
+            font-weight: 600;
+            color: var(--verde-oscuro);
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--verde-oscuro);
+            color: var(--blanco);
+            padding: 3rem 0 1.5rem;
+            text-align: center;
+        }
+        
+        .copyright {
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.95rem;
+            color: var(--verde-menta);
+        }
+        /* RESPONSIVIDAD MÓVIL - LÍNEA DE TIEMPO */
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+        padding: 0 15px;
+    }
+    
+    /* Header móvil */
+    .nav-container {
+        padding: 1rem 0;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    
+    .logo {
+        flex: 1;
+    }
+    
+    .logo i {
+        font-size: 1.4rem;
+    }
+    
+    .logo-text {
+        font-size: 1.2rem;
+    }
+    
+    .btn-regresar {
+        padding: 0.7rem 1.2rem;
+        font-size: 0.9rem;
+        white-space: nowrap;
+    }
+    
+    .btn-regresar i {
+        margin-right: 0.5rem;
+    }
+    
+    /* Hero responsivo */
+    .hero {
+        padding: 3rem 0;
+    }
+    
+    .hero h1 {
+        font-size: 1.8rem;
+        margin-bottom: 1rem;
+        line-height: 1.3;
+    }
+    
+    .hero p {
+        font-size: 1rem;
+        padding: 0 10px;
+        line-height: 1.4;
+    }
+    
+    /* Línea de tiempo móvil */
+    .timeline-section {
+        padding: 3rem 0;
+    }
+    
+    .timeline-title {
+        margin-bottom: 3rem;
+    }
+    
+    .timeline-title h2 {
+        font-size: 1.6rem;
+        padding: 0 15px;
+        margin-bottom: 0.8rem;
+    }
+    
+    .timeline-title h2::after {
+        width: 100px;
+    }
+    
+    .timeline-title p {
+        font-size: 1rem;
+        padding: 0 15px;
+        line-height: 1.4;
+    }
+    
+    /* Línea central móvil */
+    .timeline::before {
+        left: 30px !important;
+        width: 4px;
+    }
+    
+    /* Contenedores de línea de tiempo */
+    .timeline-container {
+        width: 100% !important;
+        left: 0 !important;
+        padding-left: 70px !important;
+        padding-right: 15px !important;
+        margin-bottom: 2rem;
+    }
+    
+    .timeline-container::after {
+        left: 22px !important;
+        right: auto !important;
+        width: 20px;
+        height: 20px;
+        border-width: 4px;
+        top: 40px;
+    }
+    
+    /* Eliminar flechas en móvil */
+    .timeline-container .timeline-content::after {
+        display: none !important;
+    }
+    
+    /* Contenido de la línea de tiempo */
+    .timeline-content {
+        padding: 1.5rem !important;
+        margin: 0 !important;
+    }
+    
+    .timeline-year {
+        font-size: 1.2rem;
+        margin-bottom: 0.5rem;
+    }
+    
+    .timeline-event {
+        font-size: 1.1rem;
+        margin-bottom: 0.8rem;
+        line-height: 1.3;
+    }
+    
+    .timeline-description {
+        font-size: 0.9rem;
+        line-height: 1.5;
+        margin-bottom: 1rem;
+    }
+    
+    .timeline-impact {
+        padding: 1rem;
+        font-size: 0.9rem;
+        margin-top: 1rem;
+    }
+    
+    .timeline-impact i {
+        font-size: 1.1rem;
+        margin-right: 0.8rem;
+        margin-top: 2px;
+    }
+    
+    .timeline-impact span {
+        font-size: 0.9rem;
+        line-height: 1.4;
+    }
+    
+    /* Footer móvil */
+    footer {
+        padding: 2rem 0 1rem;
+    }
+    
+    .copyright {
+        padding: 1rem 0 0;
+        font-size: 0.8rem;
+    }
+    
+    /* Mejoras de accesibilidad */
+    .timeline-content:hover {
+        transform: translateY(-5px) scale(1.01);
+    }
+}
+
+/* Para móviles muy pequeños (hasta 480px) */
+@media (max-width: 480px) {
+    .timeline-container {
+        padding-left: 60px !important;
+        padding-right: 10px !important;
+    }
+    
+    .timeline::before {
+        left: 25px !important;
+    }
+    
+    .timeline-container::after {
+        left: 17px !important;
+        width: 16px;
+        height: 16px;
+    }
+    
+    .hero h1 {
+        font-size: 1.6rem;
+        padding: 0 10px;
+    }
+    
+    .hero p {
+        font-size: 0.95rem;
+    }
+    
+    .timeline-title h2 {
+        font-size: 1.4rem;
+    }
+    
+    .timeline-title p {
+        font-size: 0.9rem;
+    }
+    
+    .timeline-content {
+        padding: 1.2rem !important;
+    }
+    
+    .timeline-year {
+        font-size: 1.1rem;
+    }
+    
+    .timeline-event {
+        font-size: 1rem;
+    }
+    
+    .btn-regresar {
+        padding: 0.6rem 1rem;
+        font-size: 0.85rem;
+    }
+    
+    .logo-text {
+        font-size: 1.1rem;
+    }
+}
+
+/* Tablets (769px - 1024px) */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .timeline::before {
+        left: 40px;
+    }
+    
+    .timeline-container {
+        width: 100%;
+        left: 0 !important;
+        padding-left: 80px !important;
+        padding-right: 30px !important;
+    }
+    
+    .timeline-container::after {
+        left: 28px !important;
+    }
+    
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+    
+    .timeline-title h2 {
+        font-size: 2rem;
+    }
+}
+
+/* Orientación horizontal móvil */
+@media (max-height: 500px) and (orientation: landscape) {
+    .hero {
+        padding: 2rem 0;
+    }
+    
+    .hero h1 {
+        font-size: 1.5rem;
+        margin-bottom: 0.5rem;
+    }
+    
+    .hero p {
+        font-size: 0.9rem;
+        margin-bottom: 1rem;
+    }
+    
+    .timeline-section {
+        padding: 2rem 0;
+    }
+    
+    .timeline-title {
+        margin-bottom: 1.5rem;
+    }
+    
+    .timeline-container {
+        margin-bottom: 1rem;
+    }
+    
+    .timeline-content {
+        padding: 1.2rem !important;
+    }
+}
+
+/* Ajustes de animación para móvil */
+@media (max-width: 768px) {
+    .timeline-container {
+        transition-delay: 0s !important;
+        transition-duration: 0.4s;
+    }
+    
+    /* Optimizar rendimiento en móvil */
+    .timeline-content {
+        transform: translateZ(0);
+        backface-visibility: hidden;
+    }
+}
+
+/* Mejoras de contraste para exterior */
+@media (max-width: 768px) {
+    .timeline-content {
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        border: 1px solid rgba(136, 201, 177, 0.2);
+    }
+    
+    .timeline-impact {
+        background-color: rgba(168, 217, 201, 0.2);
+    }
+}
+
+/* Prevenir zoom automático en iOS */
+@media screen and (max-width: 768px) {
+    input, select, textarea {
+        font-size: 16px !important;
+    }
+    
+    /* Asegurar botones táctiles */
+    .btn-regresar,
+    .timeline-content {
+        min-height: 44px;
+        touch-action: manipulation;
+    }
+}
+
+/* Optimizar texto para móvil */
+@media (max-width: 768px) {
+    body {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+    
+    .timeline-description,
+    .timeline-impact span {
+        text-align: justify;
+        hyphens: auto;
+    }
+}
+
+/* Corrección específica para la línea de tiempo en móvil */
+@media (max-width: 768px) {
+    /* Asegurar que todos los contenedores se vean igual */
+    .timeline-container.left,
+    .timeline-container.right {
+        padding-left: 70px !important;
+        padding-right: 15px !important;
+    }
+    
+    /* Espaciado uniforme entre elementos */
+    .timeline-container {
+        margin-bottom: 2rem;
+    }
+    
+    /* Ajustar posición del círculo */
+    .timeline-container::after {
+        top: 40px;
+    }
+    
+    /* Mejorar espaciado interno */
+    .timeline-content > *:last-child {
+        margin-bottom: 0;
+    }
+}
+    
+        /* TRANSICIÓN ENTRE PÁGINAS */
+        #pageTransition {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--verde-oscuro);
+            opacity: 0;
+            pointer-events: none;
+            z-index: 99999;
+            transition: opacity 0.6s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        #pageTransition.active {
+            opacity: 1;
+            pointer-events: all;
+        }
+
+.loader {
+  position: relative;
+  height: 200px;
+  width: 200px;
+  border-bottom: 3px solid #00c853;
+  box-sizing: border-box;
+  animation: drawLine 4s linear infinite;
+}
+
+.loader:before {
+  content: "";
+  position: absolute;
+  left: calc(100% + 14px);
+  bottom: -6px;
+  width: 16px;
+  height: 100px;
+  border-radius: 20px 20px 50px 50px;
+  background-repeat: no-repeat;
+  background-image:
+    linear-gradient(#00c853 6px, transparent 0),
+    linear-gradient(45deg, rgba(0, 0, 0, 0.02) 49%, white 51%),
+    linear-gradient(315deg, rgba(0, 0, 0, 0.02) 49%, white 51%),
+    linear-gradient(
+      to bottom,
+      #ffffff 10%,
+      #00c853 10%,
+      #00c853 90%,
+      #ffffff 90%
+    );
+  background-size: 3px 3px, 8px 8px, 8px 8px, 16px 88px;
+  background-position: center bottom, left 88px, right 88px, left top;
+  transform: rotate(25deg);
+  animation: pencilRot 4s linear infinite;
+}
+
+        
+
+        @keyframes drawLine {
+            0%, 100% { width: 0px }
+            45%, 55% { width: 200px }
+        }
+
+        @keyframes pencilRot {
+            0%, 45% {
+                bottom: -6px;
+                left: calc(100% + 14px);
+                transform: rotate(25deg);
+            }
+            55%,
+            100% {
+                bottom: -12px;
+                left: calc(100% + 16px);
+                transform: rotate(220deg);
+            }
+        }

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evaluación - Prevención Digital</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="Estilo6.css">
+</head>
+<body>
+    <!-- TRANSICIÓN DE PÁGINA -->
+    <div id="pageTransition" class="active">
+        <span class="loader"></span>
+    </div>
+
+    <!-- BARRA DE MENÚ SUPERIOR FIJA - MEJORADA -->
+    <!-- Esta barra SÍ baja con el scroll -->
+    <header>
+        <div class="container">
+            <nav class="nav-container">
+                <!-- Logo a la izquierda -->
+                <a href="index.html" class="logo">
+                    <i class="fas fa-shield-alt"></i>
+                    <span class="logo-text">Prevención Digital</span>
+                </a>
+                
+                <!-- Menú a la derecha -->
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Normas.html" class="nav-link">Normas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Consejos.html" class="nav-link">Consejos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Recursos.html" class="nav-link">Recursos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link active">Evaluación</a>
+                    </li>
+                </ul>
+                
+                <button class="mobile-toggle" id="mobileToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ENCABEZADO DE EVALUACIÓN - NO baja con el scroll -->
+    <header class="evaluation-header">
+        <h1>Evaluación Digital</h1>
+        <p>Comprueba lo que aprendiste sobre navegación segura</p>
+    </header>
+
+    <!-- FORMULARIO DE EVALUACIÓN -->
+    <div class="main-container">
+        <form class="evaluation-form" id="evaluationForm">
+            <!-- PREGUNTA 1 -->
+            <div class="question-card">
+                <div class="question-text">
+                    <span class="emoji">1️⃣</span>
+                    <span>¿Qué es una contraseña segura?</span>
+                </div>
+                <div class="option-group">
+                    <label class="option-label">
+                        <input type="radio" name="q1" value="incorrecta">
+                        <span class="option-text">123456</span>
+                    </label>
+                    <label class="option-label">
+                        <input type="radio" name="q1" value="correcta" data-correct>
+                        <span class="option-text">Una combinación de letras, números y símbolos</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- PREGUNTA 2 -->
+            <div class="question-card">
+                <div class="question-text">
+                    <span class="emoji">2️⃣</span>
+                    <span>¿Cómo puedes proteger tu privacidad en redes sociales?</span>
+                </div>
+                <div class="option-group">
+                    <label class="option-label">
+                        <input type="radio" name="q2" value="incorrecta">
+                        <span class="option-text">Compartiendo toda tu información</span>
+                    </label>
+                    <label class="option-label">
+                        <input type="radio" name="q2" value="correcta" data-correct>
+                        <span class="option-text">Configurando la privacidad y cuidando tus datos personales</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- PREGUNTA 3 -->
+            <div class="question-card">
+                <div class="question-text">
+                    <span class="emoji">3️⃣</span>
+                    <span>¿Por qué es importante controlar el tiempo de pantalla?</span>
+                </div>
+                <div class="option-group">
+                    <label class="option-label">
+                        <input type="radio" name="q3" value="incorrecta">
+                        <span class="option-text">Porque no afecta la salud</span>
+                    </label>
+                    <label class="option-label">
+                        <input type="radio" name="q3" value="correcta" data-correct>
+                        <span class="option-text">Porque pasar muchas horas puede afectar la salud y el bienestar</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- PREGUNTA 4 -->
+            <div class="question-card">
+                <div class="question-text">
+                    <span class="emoji">4️⃣</span>
+                    <span>¿Es seguro compartir datos personales?</span>
+                </div>
+                <div class="option-group">
+                    <label class="option-label">
+                        <input type="radio" name="q4" value="incorrecta">
+                        <span class="option-text">Sí, siempre</span>
+                    </label>
+                    <label class="option-label">
+                        <input type="radio" name="q4" value="correcta" data-correct>
+                        <span class="option-text">No, solo en sitios confiables</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- PREGUNTA 5 -->
+            <div class="question-card">
+                <div class="question-text">
+                    <span class="emoji">5️⃣</span>
+                    <span>¿Qué debes hacer al interactuar con personas desconocidas en internet?</span>
+                </div>
+                <div class="option-group">
+                    <label class="option-label">
+                        <input type="radio" name="q5" value="correcta" data-correct>
+                        <span class="option-text">Verificar perfiles, no compartir datos personales y reportar contactos sospechosos</span>
+                    </label>
+                    <label class="option-label">
+                        <input type="radio" name="q5" value="incorrecta">
+                        <span class="option-text">Aceptar todos los mensajes sin cuidado</span>
+                    </label>
+                </div>
+            </div>
+
+            <button type="button" class="submit-btn" onclick="calcularResultado()">
+                <i class="fas fa-check-circle"></i> Verificar Respuestas
+            </button>
+        </form>
+
+        <!-- RESULTADOS -->
+        <div class="result-container" id="resultContainer">
+            <div class="score-display" id="scoreDisplay">0/5</div>
+            <div class="message" id="resultMessage"></div>
+            <div class="feedback" id="resultFeedback"></div>
+            <button type="button" class="submit-btn" onclick="reiniciarEvaluacion()" style="margin-top: 30px;">
+                <i class="fas fa-redo"></i> Intentar de nuevo
+            </button>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Prevención Digital  - Recursos Educativos</p>
+    </footer>
+
+    <script>
+        // Ocultar transición de página
+        window.addEventListener('load', function() {
+            setTimeout(function() {
+                document.getElementById('pageTransition').style.opacity = '0';
+                setTimeout(function() {
+                    document.getElementById('pageTransition').style.display = 'none';
+                }, 500);
+            }, 500);
+        });
+
+        // MENÚ MÓVIL
+        document.getElementById('mobileToggle').addEventListener('click', function() {
+            document.getElementById('navMenu').classList.toggle('active');
+        });
+
+        // Cerrar menú al hacer clic en un enlace (solo en móvil)
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', function() {
+                if (window.innerWidth <= 768) {
+                    document.getElementById('navMenu').classList.remove('active');
+                }
+            });
+        });
+
+        // CALCULAR RESULTADO
+        function calcularResultado() {
+            let correctas = 0;
+            const totalPreguntas = 5;
+            
+            // Verificar cada pregunta
+            for (let i = 1; i <= totalPreguntas; i++) {
+                const opcionSeleccionada = document.querySelector(`input[name="q${i}"]:checked`);
+                if (opcionSeleccionada && opcionSeleccionada.hasAttribute('data-correct')) {
+                    correctas++;
+                    // Marcar opción correcta
+                    opcionSeleccionada.parentElement.classList.add('checked');
+                }
+            }
+            
+            // Mostrar resultados
+            const scoreDisplay = document.getElementById('scoreDisplay');
+            const resultMessage = document.getElementById('resultMessage');
+            const resultFeedback = document.getElementById('resultFeedback');
+            const resultContainer = document.getElementById('resultContainer');
+            
+            scoreDisplay.textContent = `${correctas}/${totalPreguntas}`;
+            
+            // Mensaje según puntuación
+            if (correctas === totalPreguntas) {
+                resultMessage.innerHTML = '🎉 ¡Excelente! Navegas de forma segura.';
+                resultFeedback.textContent = 'Dominas perfectamente los conceptos de seguridad digital. ¡Sigue así!';
+            } else if (correctas >= 3) {
+                resultMessage.innerHTML = '👍 ¡Buen trabajo! Tienes buenos conocimientos.';
+                resultFeedback.textContent = 'Con un poco más de práctica mejorarás aún más tus habilidades de seguridad digital.';
+            } else {
+                resultMessage.innerHTML = '⚠️ Necesitas repasar los contenidos.';
+                resultFeedback.textContent = 'Te recomendamos revisar las secciones de Consejos y Recursos para mejorar tu conocimiento sobre seguridad digital.';
+            }
+            
+            // Mostrar resultados con animación
+            resultContainer.classList.add('show');
+            
+            // Desplazar hacia los resultados
+            resultContainer.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // REINICIAR EVALUACIÓN
+        function reiniciarEvaluacion() {
+            // Limpiar selecciones
+            document.querySelectorAll('input[type="radio"]').forEach(radio => {
+                radio.checked = false;
+                radio.parentElement.classList.remove('checked');
+            });
+            
+            // Ocultar resultados
+            document.getElementById('resultContainer').classList.remove('show');
+            
+            // Regresar al inicio del formulario
+            document.getElementById('evaluationForm').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Efecto visual al seleccionar opciones
+        document.querySelectorAll('.option-label input[type="radio"]').forEach(radio => {
+            radio.addEventListener('change', function() {
+                // Remover clase checked de todas las opciones de esta pregunta
+                const questionCard = this.closest('.question-card');
+                questionCard.querySelectorAll('.option-label').forEach(label => {
+                    label.classList.remove('checked');
+                });
+                
+                // Agregar clase checked a la opción seleccionada
+                if (this.checked) {
+                    this.parentElement.classList.add('checked');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

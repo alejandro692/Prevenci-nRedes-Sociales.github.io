@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recursos - Prevención Digital</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="logo.png" type="image/png">
+    <link rel="stylesheet" href="Estilo5.css">
+</head>
+<body>
+    <!-- TRANSICIÓN ENTRE PÁGINAS -->
+    <div id="pageTransition" class="active">
+        <span class="loader"></span>
+    </div>
+    
+    <!-- MODAL PARA VIDEOS -->
+    <div id="videoModal" class="video-modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="video-container">
+                <iframe id="modalVideo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <div class="video-info">
+                <h3 id="modalTitle"></h3>
+                <p id="modalDescription"></p>
+            </div>
+        </div>
+    </div>
+    
+    <header>
+        <div class="container">
+            <nav class="nav-container">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-shield-alt"></i>
+                    <span class="logo-text">Prevención Digital</span>
+                </a>
+                
+                <button class="mobile-toggle" id="mobileToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Normas.html" class="nav-link">Normas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Consejos.html" class="nav-link">Consejos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link active">Recursos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Evaluacion.html" class="nav-link">Evaluación</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <section class="intro-header">
+        <div class="container">
+            <!-- Banner -->
+            <div class="banner-placeholder animate-text animate-up">
+                <img src="Banner.gif" alt="Banner de Recursos">
+                <div class="banner-placeholder-content">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Sección de Imágenes Educativas -->
+    <section class="imagenes-section">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="animate-text animate-down">Infografías Educativas</h2>
+                <p class="animate-text animate-up">Material visual para comprender mejor la prevención digital</p>
+            </div>
+            
+            <div class="imagenes-grid">
+                <div class="imagen-card animate-text animate-left">
+                    <img src="aprende.png" alt="Privacidad en línea">
+                    <div class="imagen-card-content">
+                        <h3>Protege tu Privacidad</h3>
+                        <p>Aprende a configurar correctamente la privacidad de tus redes sociales y proteger tu información personal.</p>
+                    </div>
+                </div>
+                
+                <div class="imagen-card animate-text animate-up">
+                    <img src="cada.png" alt="Contraseñas seguras">
+                    <div class="imagen-card-content">
+                        <h3>Contraseñas Fuertes</h3>
+                        <p>Guía visual para crear contraseñas seguras que protejan tus cuentas de accesos no autorizados.</p>
+                    </div>
+                </div>
+                
+                <div class="imagen-card animate-text animate-right">
+                    <img src="manos.png" alt="Ciberbullying">
+                    <div class="imagen-card-content">
+                        <h3>Di No al Ciberbullying</h3>
+                        <p>Identifica, previene y actúa contra el acoso en línea. Todos merecemos un espacio digital seguro.</p>
+                    </div>
+                </div>
+                
+                <div class="imagen-card animate-text animate-left">
+                    <img src="estres.png" alt="Huella digital">
+                    <div class="imagen-card-content">
+                        <h3>Tu Huella Digital</h3>
+                        <p>Todo lo que publicas deja rastro. Aprende a gestionar tu identidad digital responsablemente.</p>
+                    </div>
+                </div>
+                
+                <!-- Texto explicativo al lado de la 4ta tarjeta -->
+                <div class="texto-explicativo animate-text animate-right">
+                    <h3>¿Por qué son importantes estas infografías?</h3>
+                    <p>Las infografías educativas son herramientas visuales diseñadas específicamente para facilitar el aprendizaje sobre prevención digital. Estas imágenes condensan información clave de manera atractiva y fácil de recordar.</p>
+                    <p>Cada infografía aborda un aspecto fundamental de la seguridad en redes sociales:</p>
+                    <ul>
+                        <li><strong>Privacidad:</strong> Aprende a controlar quién ve tu información personal</li>
+                        <li><strong>Contraseñas:</strong> Descubre cómo crear claves seguras e inviolables</li>
+                        <li><strong>Ciberbullying:</strong> Identifica y combate el acoso digital</li>
+                        <li><strong>Huella Digital:</strong> Comprende el impacto permanente de tus publicaciones</li>
+                    </ul>
+                    <p style="margin-top: 1.5rem; font-style: italic; color: var(--verde-oscuro);">Recuerda: La prevención empieza con el conocimiento. Estudia estas infografías y compártelas con tus compañeros.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Sección de Videos Educativos -->
+    <section class="videos-section">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="animate-text animate-down">Videos Educativos</h2>
+                <p class="animate-text animate-up">Contenido audiovisual sobre seguridad digital</p>
+            </div>
+            
+    <div class="videos-grid">
+    <!-- Video 1 - ID: SDep2mH03y4 -->
+    <div class="video-card animate-text animate-left" onclick="openVideoModal('SDep2mH03y4', 'Seguridad en Redes Sociales', 'Tutorial completo sobre cómo mantener tu seguridad en las principales redes sociales.')">
+        <div class="video-preview">
+            <img src="https://img.youtube.com/vi/SDep2mH03y4/hqdefault.jpg" alt="Seguridad en Redes Sociales">
+            <div class="video-play-overlay">
+                <div class="video-play">
+                    <i class="fas fa-play"></i>
+                </div>
+            </div>
+        </div>
+        <div class="video-card-content">
+            <h3>Seguridad en Redes Sociales</h3>
+            <p>Consejos Clave para Protegerte en Redes Sociales</p>
+        </div>
+    </div>
+    
+    <!-- Video 2 - ID: 4LfhUbpznAg -->
+    <div class="video-card animate-text animate-right" onclick="openVideoModal('4LfhUbpznAg', 'Cómo Crear Contraseñas Seguras', 'Técnicas efectivas para crear contraseñas fuertes que sean fáciles de recordar pero difíciles de descifrar.')">
+        <div class="video-preview">
+            <img src="https://img.youtube.com/vi/4LfhUbpznAg/hqdefault.jpg" alt="Contraseñas Seguras">
+            <div class="video-play-overlay">
+                <div class="video-play">
+                    <i class="fas fa-play"></i>
+                </div>
+            </div>
+        </div>
+        <div class="video-card-content">
+            <h3>Cómo Identificar Información Falsa</h3>
+            <p>Aprende a reconocer noticias falsas antes de compartir</p>
+        </div>
+    </div>
+</div>
+        </div>
+    </section>
+    
+    <!-- Sección de Juegos Interactivos -->
+    <section class="juegos-section">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="animate-text animate-down">Juegos Educativos Interactivos</h2>
+                <p class="animate-text animate-up">Aprende jugando sobre prevención digital</p>
+            </div>
+            
+            <div class="juegos-grid">
+                <!-- Juego 1 -->
+                <div class="juego-card animate-text animate-left" onclick="toggleJuego(this, 'juego1')">
+                    <div class="juego-preview">
+                        <div class="juego-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Froggy Jumps: Información Segura</h3>
+                        <p>Juego educativo donde ayudarás a un sapo a saltar sobre la hoja correcta eligiendo respuestas verdaderas sobre seguridad digital y detección de información falsa</p>
+                        <button class="btn-jugar">
+                            <i class="fas fa-play"></i> Jugar Ahora
+                        </button>
+                    </div>
+                    <div class="juego-full" id="juego1">
+                        <div class="juego-controls">
+                            <h3>Froggy Jumps: Información Segura</h3>
+                            <button class="btn-silenciar muted" onclick="event.stopPropagation(); silenciarJuego(this, 'juego1')">
+                                <i class="fas fa-volume-up"></i> Activar Sonido
+                            </button>
+                        </div>
+                        <iframe allow="fullscreen; autoplay;" allowfullscreen 
+                                width="100%" 
+                                height="500" 
+                                frameborder="0" 
+                                src="https://es.educaplay.com/juego/27325480-prevencion_de_redes_sociales.html">
+                        </iframe>
+                        <button class="btn-cerrar" onclick="event.stopPropagation(); toggleJuego(this.parentElement.parentElement, 'juego1')">
+                            <i class="fas fa-times"></i> Cerrar Juego
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Juego 2 -->
+                <div class="juego-card animate-text animate-up" onclick="toggleJuego(this, 'juego2')">
+                    <div class="juego-preview">
+                        <div class="juego-icon">
+                            <i class="fas fa-key"></i>
+                        </div>
+                        <h3>Sopa de Letras Digital</h3>
+                        <p>Encuentra palabras clave relacionadas con la seguridad en internet, privacidad digital y uso responsable de las redes sociales.</p>
+                        <button class="btn-jugar">
+                            <i class="fas fa-play"></i> Jugar Ahora
+                        </button>
+                    </div>
+                    <div class="juego-full" id="juego2">
+                        <div class="juego-controls">
+                            <h3>Sopa de Letras Digital</h3>
+                            <button class="btn-silenciar muted" onclick="event.stopPropagation(); silenciarJuego(this, 'juego2')">
+                                <i class="fas fa-volume-up"></i> Activar Sonido
+                            </button>
+                        </div>
+                        <iframe allow="fullscreen; autoplay;" allowfullscreen 
+                                width="100%" 
+                                height="500" 
+                                frameborder="0" 
+                                src="https://es.educaplay.com/juego/27326573-prevencion_en_redes_sociales.html">
+                        </iframe>
+                        <button class="btn-cerrar" onclick="event.stopPropagation(); toggleJuego(this.parentElement.parentElement, 'juego2')">
+                            <i class="fas fa-times"></i> Cerrar Juego
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Juego 3 -->
+                <div class="juego-card animate-text animate-right" onclick="toggleJuego(this, 'juego3')">
+                    <div class="juego-preview">
+                        <div class="juego-icon">
+                            <i class="fas fa-gamepad"></i>
+                        </div>
+                        <h3>Quiz de Prevención Digital</h3>
+                        <p>Pon a prueba tus conocimientos sobre seguridad en redes sociales con este juego educativo.</p>
+                        <button class="btn-jugar">
+                            <i class="fas fa-play"></i> Jugar Ahora
+                        </button>
+                    </div>
+                    <div class="juego-full" id="juego3">
+                        <div class="juego-controls">
+                            <h3>Quiz de Prevención Digital</h3>
+                            <button class="btn-silenciar muted" onclick="event.stopPropagation(); silenciarJuego(this, 'juego3')">
+                                <i class="fas fa-volume-up"></i> Activar Sonido
+                            </button>
+                        </div>
+                        <div class="educaplay-container">
+                            <iframe class="educaplay-game" 
+                                width="100%" 
+                                height="750" 
+                                frameborder="0" 
+                                src="https://es.educaplay.com/juego/27330289-prevencion_de_redes_sociales.html">
+                            </iframe>
+                        </div>
+                        <button class="btn-cerrar" onclick="event.stopPropagation(); toggleJuego(this.parentElement.parentElement, 'juego3')">
+                            <i class="fas fa-times"></i> Cerrar Juego
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Información Adicional -->
+    <section class="info-adicional">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="animate-text animate-down">Información Adicional Importante</h2>
+                <p class="animate-text animate-up">Datos clave sobre seguridad digital que debes conocer</p>
+            </div>
+            
+            <div class="info-grid">
+                <div class="info-card animate-text animate-left">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <h3>Riesgos Comunes</h3>
+                    <p>El 70% de los jóvenes han experimentado algún tipo de interacción negativa en redes sociales. Conocer los riesgos es el primer paso para prevenirlos.</p>
+                </div>
+                
+                <div class="info-card animate-text animate-up">
+                    <i class="fas fa-user-lock"></i>
+                    <h3>Identidad Digital</h3>
+                    <p>Todo lo que compartes en línea forma parte de tu identidad digital. Esta información puede permanecer en internet de forma permanente.</p>
+                </div>
+                
+                <div class="info-card animate-text animate-right">
+                    <i class="fas fa-clock"></i>
+                    <h3>Tiempo de Pantalla</h3>
+                    <p>Los adolescentes pasan en promedio 7 horas diarias en dispositivos digitales. Es importante establecer límites saludables.</p>
+                </div>
+                
+                <div class="info-card animate-text animate-left">
+                    <i class="fas fa-users"></i>
+                    <h3>Redes de Apoyo</h3>
+                    <p>Hablar con padres, maestros o adultos de confianza sobre tus experiencias en línea es fundamental para tu seguridad.</p>
+                </div>
+                
+                <div class="info-card animate-text animate-up">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>Buenas Prácticas</h3>
+                    <p>Verificar la información antes de compartirla, usar autenticación de dos factores y actualizar contraseñas regularmente son hábitos esenciales.</p>
+                </div>
+                
+                <div class="info-card animate-text animate-right">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Educación Continua</h3>
+                    <p>La tecnología evoluciona constantemente. Mantente actualizado sobre nuevas amenazas y medidas de seguridad digital.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Prevención Digital</h3>
+                    <p style="font-size: 0.9rem;">Iniciativa educativa para el uso seguro de redes sociales en estudiantes de Básica Superior.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="Normas.html">Normas</a></li>
+                        <li><a href="Consejos.html">Consejos</a></li>
+                        <li><a href="#">Recursos</a></li>
+                        <li><a href="Evaluacion.html">Evaluación</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2026 Prevención Digital - Recursos Educativos</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // SOLUCIÓN DEFINITIVA PARA ANUNCIOS DE EDUCAPLAY
+        
+        // Variable para controlar el sonido
+        let sonidoActivado = {
+            'juego1': false,
+            'juego2': false, 
+            'juego3': false
+        };
+        
+        // Función para cambiar el estado del sonido
+        function silenciarJuego(btn, juegoId) {
+            const iframe = document.querySelector(`#${juegoId} iframe`);
+            
+            if (!iframe) return;
+            
+            if (sonidoActivado[juegoId]) {
+                // SILENCIAR el juego
+                sonidoActivado[juegoId] = false;
+                btn.classList.remove('unmuted');
+                btn.classList.add('muted');
+                btn.innerHTML = '<i class="fas fa-volume-up"></i> Activar Sonido';
+                
+                // Intentar silenciar el iframe
+                try {
+                    iframe.contentWindow.postMessage('mute', '*');
+                    iframe.contentWindow.postMessage('volume=0', '*');
+                } catch (e) {
+                    // Si falla, recargar con parámetro muted
+                    let src = iframe.src;
+                    if (!src.includes('muted=1')) {
+                        src += (src.includes('?') ? '&' : '?') + 'muted=1';
+                        iframe.src = src;
+                    }
+                }
+            } else {
+                // ACTIVAR sonido
+                sonidoActivado[juegoId] = true;
+                btn.classList.remove('muted');
+                btn.classList.add('unmuted');
+                btn.innerHTML = '<i class="fas fa-volume-mute"></i> Silenciar';
+                
+                // Intentar activar sonido
+                try {
+                    iframe.contentWindow.postMessage('unmute', '*');
+                    iframe.contentWindow.postMessage('volume=50', '*');
+                } catch (e) {
+                    // Si falla, recargar sin muted
+                    let src = iframe.src;
+                    src = src.replace('muted=1', '').replace('&&', '&').replace('?&', '?');
+                    if (src.endsWith('?') || src.endsWith('&')) {
+                        src = src.slice(0, -1);
+                    }
+                    iframe.src = src;
+                }
+            }
+        }
+        
+        // Función para forzar silencio en un juego
+        function forzarSilencio(juegoId) {
+            const btn = document.querySelector(`#${juegoId} .btn-silenciar`);
+            if (btn && sonidoActivado[juegoId]) {
+                sonidoActivado[juegoId] = false;
+                btn.classList.remove('unmuted');
+                btn.classList.add('muted');
+                btn.innerHTML = '<i class="fas fa-volume-up"></i> Activar Sonido';
+            }
+        }
+        
+        // Función para expandir/contraer juegos
+        function toggleJuego(card, juegoId) {
+            const allCards = document.querySelectorAll('.juego-card');
+            
+            if (card.classList.contains('expanded')) {
+                card.classList.remove('expanded');
+                // Silenciar al cerrar
+                forzarSilencio(juegoId);
+            } else {
+                // Contraer todos
+                allCards.forEach(c => {
+                    c.classList.remove('expanded');
+                    // Silenciar juegos que se cierran
+                    const juegoCerradoId = c.querySelector('.juego-full')?.id;
+                    if (juegoCerradoId) {
+                        forzarSilencio(juegoCerradoId);
+                    }
+                });
+                // Expandir este
+                card.classList.add('expanded');
+            }
+        }
+        
+        // Silenciar todo cuando se pierde el foco
+        window.addEventListener('blur', () => {
+            Object.keys(sonidoActivado).forEach(juegoId => {
+                forzarSilencio(juegoId);
+            });
+        });
+        
+        // Silenciar todo cuando se cambia de pestaña
+        document.addEventListener('visibilitychange', () => {
+            if (document.hidden) {
+                Object.keys(sonidoActivado).forEach(juegoId => {
+                    forzarSilencio(juegoId);
+                });
+            }
+        });
+        
+        // Toggle del menú móvil
+        document.getElementById('mobileToggle').addEventListener('click', function() {
+            document.getElementById('navMenu').classList.toggle('active');
+            this.querySelector('i').classList.toggle('fa-bars');
+            this.querySelector('i').classList.toggle('fa-times');
+        });
+        
+        // Cerrar menú al hacer clic en enlace
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', function() {
+                document.getElementById('navMenu').classList.remove('active');
+                document.getElementById('mobileToggle').querySelector('i').classList.add('fa-bars');
+                document.getElementById('mobileToggle').querySelector('i').classList.remove('fa-times');
+            });
+        });
+        
+        // MODAL DE VIDEO
+        const videoModal = document.getElementById('videoModal');
+        const modalVideo = document.getElementById('modalVideo');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalDescription = document.getElementById('modalDescription');
+        const modalClose = document.querySelector('.modal-close');
+        const modalOverlay = document.querySelector('.modal-overlay');
+        
+        function openVideoModal(videoId, title, description) {
+            modalVideo.src = `https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0&modestbranding=1&controls=1&mute=1`;
+            modalTitle.textContent = title;
+            modalDescription.textContent = description;
+            videoModal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+            
+            // Silenciar todos los juegos
+            Object.keys(sonidoActivado).forEach(juegoId => {
+                forzarSilencio(juegoId);
+            });
+        }
+        
+        function closeVideoModal() {
+            videoModal.classList.remove('active');
+            modalVideo.src = '';
+            document.body.style.overflow = '';
+        }
+        
+        modalClose.addEventListener('click', closeVideoModal);
+        modalOverlay.addEventListener('click', closeVideoModal);
+        
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && videoModal.classList.contains('active')) {
+                closeVideoModal();
+            }
+        });
+        
+        // Animación de elementos al hacer scroll
+        document.addEventListener('DOMContentLoaded', function() {
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animated');
+                        
+                        if (entry.target.classList.contains('imagen-card') || 
+                            entry.target.classList.contains('video-card') ||
+                            entry.target.classList.contains('juego-card') ||
+                            entry.target.classList.contains('info-card')) {
+                            entry.target.style.opacity = '1';
+                            entry.target.style.transform = 'translateY(0)';
+                        }
+                    }
+                });
+            }, { 
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            });
+            
+            const animatedElements = document.querySelectorAll('.animate-text');
+            animatedElements.forEach(el => {
+                observer.observe(el);
+            });
+            
+            const cardElements = document.querySelectorAll('.imagen-card, .video-card, .juego-card, .info-card');
+            cardElements.forEach(el => {
+                if (!el.classList.contains('animate-text')) {
+                    el.style.opacity = '0';
+                    el.style.transform = 'translateY(20px)';
+                    el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+                    observer.observe(el);
+                }
+            });
+
+            // TRANSICIÓN 100% FUNCIONAL
+            const transition = document.getElementById("pageTransition");
+            
+            setTimeout(() => {
+                transition.classList.remove("active");
+            }, 800);
+            
+            document.addEventListener("click", function(e) {
+                if (e.target.tagName === "A") {
+                    const link = e.target;
+                    const href = link.getAttribute("href");
+                    
+                    if (href && !href.startsWith("#")) {
+                        e.preventDefault();
+                        transition.classList.add("active");
+                        
+                        setTimeout(() => {
+                            window.location.href = href;
+                        }, 800);
+                    }
+                }
+            });
+        });
+        
+        // Hacer funciones globales
+        window.toggleJuego = toggleJuego;
+        window.openVideoModal = openVideoModal;
+        window.silenciarJuego = silenciarJuego;
+    </script>
+</body>
+</html>

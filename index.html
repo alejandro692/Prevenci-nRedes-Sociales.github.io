@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prevención en Redes Sociales - Básica Superior</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="logo.png" type="image/png">
+    <link rel="stylesheet" href="Estilo1.css">
+</head>
+<body>
+    <!-- PANTALLA DE BIENVENIDA -->
+    <div id="welcomeScreen">
+        <div id="welcomeMessage" class="welcome-message">
+            <span class="welcome-text">¡Bienvenido </span>
+            <span class="welcome-name" id="userName"></span>
+            <span class="welcome-rest"> a nuestro sitio web de prevención de redes sociales!</span>
+        </div>
+        <span class="loader"></span>
+    </div>
+
+    <!-- TRANSICIÓN ENTRE PÁGINAS -->
+    <div id="pageTransition" class="active">
+        <span class="page-loader"></span>
+    </div>
+
+    <!-- Header y Navegación -->
+    <header>
+        <div class="container">
+            <nav class="nav-container">
+                <a href="#" class="logo">
+                    <i class="fas fa-shield-alt"></i>
+                    <span class="logo-text">Prevención Digital</span>
+                </a>
+                
+                <button class="mobile-toggle" id="mobileToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item">
+                        <a href="#" class="nav-link active">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Normas.html" class="nav-link">Normas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Consejos.html" class="nav-link">Consejos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Recursos.html" class="nav-link">Recursos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Evaluacion.html" class="nav-link">Evaluación</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Seguridad en Redes Sociales para Básica Superior</h1>
+                <p>Aprende a navegar de forma segura y responsable en el mundo digital</p>
+                <a href="Normas.html" class="btn">Ver Guías de Seguridad</a>
+            </div>
+        </div>
+    </section>
+ 
+    <!-- Sección de Importancia -->
+    <section class="info-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>¿Por Qué es Importante la Prevención?</h2>
+                <p style="color: var(--gris-oscuro); margin-top: 0.5rem; font-size: 1rem;">La educación digital temprana protege a los estudiantes</p>
+            </div>
+            
+            <div class="features-grid">
+                <!-- Tarjeta 1 -->
+                <div class="feature-card">
+                    <img src="Privacidad.jpg"
+                         alt="Protección de datos" class="feature-img">
+                    <div class="feature-content">
+                        <div class="feature-icon">
+                            <i class="fas fa-user-lock"></i>
+                        </div>
+                        <h3>Privacidad y Seguridad</h3>
+                        <p>Aprende a proteger tu información personal, contraseñas y datos sensibles en línea. Configura correctamente la privacidad de tus redes sociales.</p>
+                    </div>
+                </div>
+                
+                <!-- Tarjeta 2 -->
+                <div class="feature-card">
+                    <img src="Bienestar digital.png" 
+                         alt="Salud digital" class="feature-img">
+                    <div class="feature-content">
+                        <div class="feature-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>Bienestar Digital</h3>
+                        <p>Mantén un equilibrio saludable entre la vida en línea y offline. Aprende a reconocer y prevenir el ciberacoso y otras conductas dañinas.</p>
+                    </div>
+                </div>
+                
+                <!-- Tarjeta 3 -->
+                <div class="feature-card">
+                    <img src="Redimiento Academico.png" 
+                         alt="Estudio y tecnología" class="feature-img">
+                    <div class="feature-content">
+                        <div class="feature-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>Rendimiento Académico</h3>
+                        <p>Establece límites saludables para que las redes sociales no interfieran con tus estudios. Descubre herramientas educativas seguras.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Estadísticas -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="section-title">
+                <h2 style="color: var(--blanco);">Datos Importantes</h2>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3>85%</h3>
+                    <p>Usan redes sociales diariamente</p>
+                </div>
+                <div class="stat-item">
+                    <h3>47%</h3>
+                    <p>Reciben mensajes inapropiados</p>
+                </div>
+                <div class="stat-item">
+                    <h3>62%</h3>
+                    <p>Padres sin controles parentales</p>
+                </div>
+                <div class="stat-item">
+                    <h3>78%</h3>
+                    <p>Incidentes en escuelas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Testimonios -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Lo Que Dicen</h2>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "Desde que implementamos estas normas, hemos visto una reducción significativa en problemas relacionados con redes sociales entre nuestros estudiantes."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">ML</div>
+                        <div>
+                            <h4>María López</h4>
+                            <p>Directora Escolar</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "Como psicóloga, veo cómo el uso responsable mejora la autoestima y relaciones sociales de los adolescentes. La prevención temprana es clave."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">CR</div>
+                        <div>
+                            <h4>Carlos Rodríguez</h4>
+                            <p>Psicólogo Educativo</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "Mi hijo ahora comprende los riesgos en línea y sabe cómo protegerse. Estos recursos han sido invaluables para nuestra familia."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AG</div>
+                        <div>
+                            <h4>Ana González</h4>
+                            <p>Madre de estudiante</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Sección de Recursos -->
+    <section class="resources-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Recursos de Prevención</h2>
+                <p style="color: var(--gris-oscuro); margin-top: 0.5rem;">Materiales para estudiantes, padres y educadores</p>
+            </div>
+            
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3>Guías Didácticas</h3>
+                    <p>Material educativo para trabajar en clase sobre seguridad digital.</p>
+                </div>
+                
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Videos Educativos</h3>
+                    <p>Contenido audiovisual sobre prevención de riesgos en línea.</p>
+                </div>
+                
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Herramientas Prácticas</h3>
+                    <p>Checklists y recursos para aplicar la prevención diariamente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Prevención Digital</h3>
+                    <p style="font-size: 0.9rem;">Iniciativa para promover el uso seguro de redes sociales en estudiantes de Básica Superior.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" class="nav-link-inicio">Inicio</a></li>
+                        <li><a href="Normas.html" class="nav-link-externo">Normas</a></li>
+                        <li><a href="Consejos.html" class="nav-link-externo">Consejos</a></li>
+                        <li><a href="Recursos.html" class="nav-link-externo">Recursos</a></li>
+                        <li><a href="Evaluacion.html" class="nav-link-externo">Evaluación</a></li>
+                    </ul>
+                </div>
+                
+
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2026 Prevención Digital - Básica Superior</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Botón Ir Arriba -->
+    <button id="backToTop" title="Volver arriba">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+    
+    <script>
+        // FUNCIÓN PARA LA PANTALLA DE BIENVENIDA - SOLO UNA VEZ POR SESIÓN
+        function showWelcomeScreen() {
+            // Verificar si ya fue saludado en esta sesión usando sessionStorage
+            const alreadyGreeted = sessionStorage.getItem('userGreeted');
+            
+            if (!alreadyGreeted) {
+                // Pedir el nombre al usuario SOLO SI NO HA SIDO SALUDADO ANTES
+                let userName = prompt("¡Hola! Por favor, ingresa tu nombre:");
+                
+                // Si el usuario cancela o no escribe nada, usar un nombre por defecto
+                if (!userName || userName.trim() === "") {
+                    userName = "Visitante";
+                }
+                
+                // Guardar el nombre en sessionStorage para usarlo después
+                sessionStorage.setItem('userName', userName);
+                
+                // Mostrar el nombre en el mensaje de bienvenida
+                document.getElementById('userName').textContent = userName;
+                
+                // Mostrar mensaje de bienvenida y loader por 5 segundos
+                setTimeout(() => {
+                    // Ocultar la pantalla de bienvenida
+                    document.getElementById('welcomeScreen').classList.add('hidden');
+                    
+                    // Iniciar las animaciones del contenido
+                    initAnimations();
+                    
+                    // Marcar que el usuario ya fue saludado en esta sesión
+                    sessionStorage.setItem('userGreeted', 'true');
+                }, 5000); // 5 segundos para el mensaje de bienvenida
+            } else {
+                // Si ya fue saludado, ocultar inmediatamente la pantalla de bienvenida
+                document.getElementById('welcomeScreen').style.display = 'none';
+                initAnimations();
+            }
+        }
+
+        // Toggle del menú móvil
+        document.getElementById('mobileToggle').addEventListener('click', function() {
+            document.getElementById('navMenu').classList.toggle('active');
+            this.querySelector('i').classList.toggle('fa-bars');
+            this.querySelector('i').classList.toggle('fa-times');
+        });
+        
+        // Cerrar menú al hacer clic en enlace
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', function() {
+                document.getElementById('navMenu').classList.remove('active');
+                document.getElementById('mobileToggle').querySelector('i').classList.add('fa-bars');
+                document.getElementById('mobileToggle').querySelector('i').classList.remove('fa-times');
+            });
+        });
+        
+        // Animación de elementos al hacer scroll
+        function initAnimations() {
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            // Observar elementos para animaciones
+            const animatedElements = document.querySelectorAll('.feature-card, .stat-item, .testimonial-card, .resource-card');
+            animatedElements.forEach(el => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(20px)';
+                el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+                observer.observe(el);
+            });
+            
+            // Mostrar/ocultar botón "ir arriba"
+            window.addEventListener('scroll', function() {
+                const backToTop = document.getElementById('backToTop');
+                if (window.scrollY > 300) {
+                    backToTop.classList.add('show');
+                } else {
+                    backToTop.classList.remove('show');
+                }
+            });
+            
+            // Botón "ir arriba"
+            document.getElementById('backToTop').addEventListener('click', function() {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        }
+
+        // Iniciar la pantalla de bienvenida cuando se carga la página
+        document.addEventListener('DOMContentLoaded', showWelcomeScreen);
+
+        // TRANSICIÓN ENTRE PÁGINAS - CORREGIDO
+        document.addEventListener('DOMContentLoaded', function() {
+            // Remover la transición inicial después de 1 segundo
+            setTimeout(() => {
+                const transition = document.getElementById('pageTransition');
+                transition.classList.remove('active');
+            }, 1000);
+            
+            // Aplicar transición solo a enlaces que navegan a otras páginas
+            document.querySelectorAll('a[href]').forEach(link => {
+                const url = link.getAttribute('href');
+                
+                // Si el enlace apunta a la misma página (inicio) o es una ancla (#), no aplicar transición
+                if (!url || 
+                    url === '#' || 
+                    url.startsWith('#') || 
+                    url === window.location.pathname ||
+                    link.classList.contains('no-transition')) {
+                    return; // No hacer nada
+                }
+                
+                // Verificar si el enlace es externo (otra página HTML)
+                const isExternalPage = url.endsWith('.html') || 
+                                     (!url.includes('#') && !url.includes('javascript:'));
+                
+                if (isExternalPage) {
+                    link.addEventListener('click', function(e) {
+                        e.preventDefault(); // Prevenir navegación inmediata
+                        
+                        const transition = document.getElementById('pageTransition');
+                        transition.classList.add('active');
+                        
+                        // Navegar después de la animación
+                        setTimeout(() => {
+                            window.location.href = url;
+                        }, 800); // Tiempo suficiente para la animación
+                    });
+                }
+            });
+            
+            // También manejar enlaces específicos con clase 'nav-link-externo'
+            document.querySelectorAll('.nav-link-externo').forEach(link => {
+                link.addEventListener('click', function(e) {
+                    const url = this.getAttribute('href');
+                    if (url) {
+                        e.preventDefault();
+                        const transition = document.getElementById('pageTransition');
+                        transition.classList.add('active');
+                        
+                        setTimeout(() => {
+                            window.location.href = url;
+                        }, 800);
+                    }
+                });
+            });
+            
+            // Enlace "Inicio" no debe tener transición si ya estamos en inicio
+            document.querySelectorAll('.nav-link-inicio').forEach(link => {
+                link.addEventListener('click', function(e) {
+                    if (window.location.pathname.endsWith('index.html') || 
+                        window.location.pathname === '/' ||
+                        window.location.pathname.endsWith('/')) {
+                        e.preventDefault(); // Evitar navegación si ya estamos en inicio
+                        window.scrollTo({ top: 0, behavior: 'smooth' });
+                    }
+                });
+            });
+            
+            // Enlaces del menú principal (nav-menu)
+            document.querySelectorAll('.nav-menu a').forEach(link => {
+                link.addEventListener('click', function(e) {
+                    const url = this.getAttribute('href');
+                    
+                    // Si es un enlace a otra página (no ancla ni inicio)
+                    if (url && !url.startsWith('#') && url !== '#') {
+                        // Si el enlace no es a la página actual
+                        if (!this.classList.contains('active') && url !== window.location.pathname) {
+                            e.preventDefault();
+                            const transition = document.getElementById('pageTransition');
+                            transition.classList.add('active');
+                            
+                            setTimeout(() => {
+                                window.location.href = url;
+                            }, 800);
+                        }
+                    }
+                });
+            });
+            
+            // Botón del hero section
+            const heroBtn = document.querySelector('.hero .btn');
+            if (heroBtn) {
+                heroBtn.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const transition = document.getElementById('pageTransition');
+                    transition.classList.add('active');
+                    
+                    setTimeout(() => {
+                        window.location.href = this.getAttribute('href');
+                    }, 800);
+                });
+            }
+        });
+    </script>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
+</html>
